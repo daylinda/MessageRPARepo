@@ -1,0 +1,13 @@
+﻿{
+  "Name": "wds-ic-sticker-smiley",
+  "Type": "Element",
+  "Id": "31_5vKLVDkmW_G_MEbeXcQ",
+  "Reference": "DBZz9Iv8m0KtS4K8rSfhnA/31_5vKLVDkmW_G_MEbeXcQ",
+  "ParentRef": "DBZz9Iv8m0KtS4K8rSfhnA/0U8rU7trtU67XB6X-ai-dA",
+  "Created": "2026-06-19T05:25:54.7314936Z",
+  "Updated": "2026-06-19T05:25:54.7314936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

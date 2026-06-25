@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "ParentsMessage",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "04112072-8ada-4466-b8a2-ec8eb0010145",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "ParentsMessage",
+      "description": null
+    },
+    "locks": [],
+    "key": "81ccaea8-d067-4a4a-bf0c-5885d6bc7bae"
+  }
+}

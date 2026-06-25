@@ -1,0 +1,12 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "c57f2e05-1a67-4d80-9abf-b61662b6f764",
+  "Projects": [
+    {
+      "Type": "Process",
+      "ProjectRelativePath": "ParentsMessage/project.uiproj",
+      "Id": "04112072-8ada-4466-b8a2-ec8eb0010145"
+    }
+  ]
+}

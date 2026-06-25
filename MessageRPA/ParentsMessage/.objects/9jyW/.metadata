@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome WhatsApp",
+  "Type": "App",
+  "Id": "9jyW6qYy2Eqz1sEhYFkxlQ",
+  "Reference": "DBZz9Iv8m0KtS4K8rSfhnA/9jyW6qYy2Eqz1sEhYFkxlQ",
+  "Created": "2026-06-19T05:25:53.9174124Z",
+  "Updated": "2026-06-19T05:25:53.9174124Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

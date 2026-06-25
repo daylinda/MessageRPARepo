@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome WhatsApp",
+  "Type": "Screen",
+  "Id": "0U8rU7trtU67XB6X-ai-dA",
+  "Reference": "DBZz9Iv8m0KtS4K8rSfhnA/0U8rU7trtU67XB6X-ai-dA",
+  "ParentRef": "DBZz9Iv8m0KtS4K8rSfhnA/yweV6wjn-0iwUqU6XOrORA",
+  "Created": "2026-06-19T05:25:54.2021802Z",
+  "Updated": "2026-06-19T05:25:54.2021802Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

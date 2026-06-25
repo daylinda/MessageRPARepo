@@ -1,0 +1,229 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" this:Main.in_contact="Panda" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_contact" Type="InArgument(x:String)" />
+  </x:Members>
+  <sap2010:ExpressionActivityEditor.ExpressionActivityEditor>C#</sap2010:ExpressionActivityEditor.ExpressionActivityEditor>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models.FilterBuilder</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Helpers.TypeDetailsCustomization</x:String>
+      <x:String>UiPath.IntegrationService.Activities.Runtime.Activities</x:String>
+      <x:String>UiPath.Platform.Activities</x:String>
+      <x:String>UiPath.Web.Activities.Http.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Net</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Web.Activities.Http</x:String>
+      <x:String>UiPath.Sdk.Activities</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection.Contracts</x:String>
+      <x:String>UiPath.Sdk.Activities.DependencyInjection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.IntegrationService.Activities.Runtime</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Net.HttpListener</AssemblyReference>
+      <AssemblyReference>System.Net.WebProxy</AssemblyReference>
+      <AssemblyReference>System.Net.NameResolution</AssemblyReference>
+      <AssemblyReference>System.Net.WebHeaderCollection</AssemblyReference>
+      <AssemblyReference>System.Net.WebClient</AssemblyReference>
+      <AssemblyReference>System.Net.Requests</AssemblyReference>
+      <AssemblyReference>System.Net.ServicePoint</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="574.6666666666666,1474.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" DisplayName="Chrome WhatsApp" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,1452" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="IfNotOpen" ScopeGuid="52212f00-a6f3-43d8-a1b2-45330e7333bd" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1210" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into ''INPUT _r_a_''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,292.6666666666667" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="52212f00-a6f3-43d8-a1b2-45330e7333bd" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="655c9ab8-ed1f-494d-92aa-2bc9ba463272" CvElementArea="138, 238, 706, 63" CvType="InputBox" DesignTimeRectangle="211, 255, 634, 30" DesignTimeScaleFactor="1.5" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='_r_a_' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='_r_a_' tag='INPUT' type='text' class='html-input xdj266r x14z9mp xat24cr x1lziwak xexx8yu x18d9i69 x1c1uobl x14ug900 xjbqb8w x1v8p93f x1o3jo1z x16stqrj xv5lvn5 x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1qx5ct2 xlyipyv xh8yej3 x1uvtmcs x1hcheoe x1nzty39 xkrh14z x1f6kntn xjb2p0i x8r4c90 xo1l8bm x1ic7a3i x12xpedu' placeholder='Search or start a new chat' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4674dde0-7581-430c-9a48-647dc51c3659" InformativeScreenshot="e652b7853b1937330f8a83f15280bb08.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.Text>
+                <InArgument x:TypeArguments="x:String">
+                  <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_2">in_contact</CSharpValue>
+                </InArgument>
+              </uix:NTypeInto.Text>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Contact" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="52212f00-a6f3-43d8-a1b2-45330e7333bd" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" DesignTimeRectangle="239, 510, 489, 36" DesignTimeScaleFactor="1.5" FullSelectorArgument="&lt;webctrl aaname=' ' parentid='pane-side' tag='SPAN' /&gt;" Guid="b31c7b09-80f9-4b8e-9ff3-b4e979498860" InformativeScreenshot="f45cda3d5e23deba9ffeb88545cb5e1f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='WhatsApp' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive">
+                  <uix:TargetAnchorable.FuzzySelectorArgument>
+                    <InArgument x:TypeArguments="x:String">
+                      <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_3">"&lt;webctrl aaname=' ' parentid='pane-side' tag='SPAN' type='' class='x1iyjqo2 x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft x1rg5ohu x1jchvi3 xjb2p0i xo1l8bm x17mssa0 x1ic7a3i xnpuxes' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='"+in_contact+"' /&gt;"</CSharpValue>
+                    </InArgument>
+                  </uix:TargetAnchorable.FuzzySelectorArgument>
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'wds-ic-sticker-smiley'" EmptyFieldMode="MultiLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="52212f00-a6f3-43d8-a1b2-45330e7333bd" Text="I am testing my automation, my parents are annoyed I do not text them, this makes it easier" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="web.whatsapp.com" CVScreenId="628b23b1-8a6f-40a2-af0d-3e976cb61806" ContentHash="2cCjYWVLK0mYbVUZYw9kfw" CvElementArea="891, 925, 1021, 76" CvType="InputBox" DesignTimeRectangle="1031, 945, 806, 34" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='selectable-text copyable-text x15bjb6t x1n2onr6' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3e33ecf6-7f1d-4b98-bade-851d8318420e" InformativeScreenshot="da788e4f39479c54848bce24622399d5.png" Reference="DBZz9Iv8m0KtS4K8rSfhnA/31_5vKLVDkmW_G_MEbeXcQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='WhatsApp' /&gt;" SearchSteps="Selector, FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="628b23b1-8a6f-40a2-af0d-3e976cb61806" CvElementArea="891, 925, 1021, 76" CvType="InputBox" DesignTimeRectangle="974, 945, 36, 36" FuzzySelectorArgument="&lt;webctrl type='' parentid='main' tag='SPAN' class='xxk0z11 xvy4d1p' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:text='wds-ic-sticker-smiley' /&gt;" Guid="f7d63019-76b1-42cb-8f03-9b4672bceaa7" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+              <uix:NKeyboardShortcuts.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NKeyboardShortcuts.VerifyOptions>
+            </uix:NKeyboardShortcuts>
+            <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,117.33333333333333" sap2010:WorkflowViewState.IdRef="Delay_1" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1030" BrowserType="Chrome" ContentHash="FSIVcE7ZY0mIsxQqsFljqQ" IconBase64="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" InformativeScreenshot="d34bd5f636d48f51deb59a5722308cfd.jpg" Reference="DBZz9Iv8m0KtS4K8rSfhnA/0U8rU7trtU67XB6X-ai-dA" Selector="&lt;html app='chrome.exe' title='WhatsApp' /&gt;" Url="https://web.whatsapp.com/" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

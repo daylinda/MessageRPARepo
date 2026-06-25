@@ -1,0 +1,6 @@
+{
+  "Name": "ParentsMessage",
+  "ProjectType": "Process",
+  "Description": "Sending a message to parents everyday",
+  "MainFile": "Main.xaml"
+}
